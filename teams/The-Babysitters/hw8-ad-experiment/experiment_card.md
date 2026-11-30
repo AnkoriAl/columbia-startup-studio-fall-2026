@@ -36,7 +36,7 @@ The Reddit ad will bring at least **5 signups in seven days**. At the first day'
 - **Destination:** our homepage, https://claudedaycare.com/. UTM tags were added on Nov 20: `?utm_source=reddit&utm_medium=paid&utm_campaign=hw9_ad_test`.
 - **What counts as a signup:** a new account on claudedaycare.com created during the test.
 - **Where we read signups from:** our database. Our public count is https://claudedaycare.com/api/metrics, and we cross-check against Google Analytics by UTM. A Reddit pixel was attached; Reddit reports 0 results for it, with no optimization goal set.
-- **Tracking check:** on Nov 18 Mitchell opened a tagged test link (`utm_source=internal_qa&utm_medium=test&utm_campaign=analytics_check_1118`), and the visit reached Google Analytics (the `internal_qa / test` row in `analytics/ga_traffic_by_source_campaign.png`). The ad's own link had no UTM tags at first, so its first visits (about Nov 18–19) reached Google Analytics as Direct or Unassigned. We added the tags on Nov 20, and Google Analytics shows its first reddit / paid session that day.
+- **Tracking check:** on Nov 18 Mitchell opened a tagged test link (`utm_source=internal_qa&utm_medium=test&utm_campaign=analytics_check_1118`), and the visit reached Google Analytics (the `internal_qa / test` row in `analytics/ga_traffic_by_source_campaign.png`). The ad's own link had no UTM tags at first, so its first visits (about Nov 18–19) reached Google Analytics as Direct or Unassigned. We added the tags on Nov 20, and Google Analytics shows its first reddit / paid session that day. **Checked again on Nov 30:** a visit to a landing page from a tagged link (`utm_source=internal_qa&utm_medium=test&utm_campaign=analytics_check_1130`), followed by an email signup, arrived in Google Analytics Realtime. The `sign_up` key event carried `campaign_source` = `internal_qa` (`analytics/ga_realtime_tracking_check_2026-11-30.png`).
 - **Expected clicks:** about 130 for $100, from the first day's $0.75 cost per click.
 
 ## 6. The bar
@@ -85,6 +85,7 @@ Google Analytics, Nov 17–27: 134 sessions from reddit / paid (campaign `hw9_ad
 - `screenshots/reddit_ad_creative.png`: the ad as shown
 - `screenshots/reddit_ads_dashboard_2026-11-19.png`: the campaign active with delivery after day one
 - `analytics/ga_traffic_by_source_campaign.png`: Google Analytics sessions by source, medium and campaign
+- `analytics/ga_realtime_tracking_check_2026-11-30.png`: Google Analytics Realtime, Nov 30. A tagged visit and an email signup: the `sign_up` key event with `campaign_source` = `internal_qa`
 
 ## 9. Result
 
